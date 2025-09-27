@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+	<modelVersion>4.0.0</modelVersion>
+	<parent>
+		<groupId>org.springframework.boot</groupId>
+		<artifactId>spring-boot-starter-parent</artifactId>
+		<version>3.3.4</version>
+		<relativePath/> <!-- lookup parent from repository -->
+	</parent>
+	<groupId>com.rfquispel.library</groupId>
+	<artifactId>library-management-api</artifactId>
+	<version>1.0.0</version>
+	<packaging>jar</packaging>
+	<name>Library Management API</name>
+	<description>Sistema de gestión bibliotecaria - API REST completa para administración integral de recursos bibliográficos, usuarios y servicios</description>
+	<url>https://github.com/rfquispel/library-management-api</url>
+	<licenses>
+		<license>
+			<name>MIT License</name>
+			<url>https://opensource.org/licenses/MIT</url>
+			<distribution>repo</distribution>
+			<comments>A business-friendly OSS license</comments>
+		</license>
+	</licenses>
+	
+	<developers>
+		<developer>
+			<id>rfquispel</id>
+			<name>Ricardo Fermin Quispe Lujan</name>
+			<email>rfquispel@gmail.com</email>
+			<url>https://github.com/rfquispel</url>
+			<organization>Independent Developer</organization>
+			<organizationUrl>https://github.com/rfquispel</organizationUrl>
+			<roles>
+				<role>developer</role>
+			</roles>
+			<timezone>America/Lima</timezone>
+			<properties>
+				<picUrl>https://github.com/rfquispel.png</picUrl>
+			</properties>
+		</developer>
+	</developers>
+	
+	<scm>
+		<connection>scm:git:git://github.com/rfquispel/library-management-api.git</connection>
+		<developerConnection>scm:git:ssh://github.com:rfquispel/library-management-api.git</developerConnection>
+		<tag>HEAD</tag>
+		<url>https://github.com/rfquispel/library-management-api</url>
+	</scm>
+	<properties>
+		<java.version>21</java.version>
+		<maven.compiler.source>21</maven.compiler.source>
+		<maven.compiler.target>21</maven.compiler.target>
+		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+		<project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
+		<spring-boot.version>3.3.4</spring-boot.version>
+		
+		<!-- Información del Proyecto -->
+		<project.author>Ricardo Fermin Quispe Lujan</project.author>
+		<project.inception.year>2025</project.inception.year>
+		<project.organization.name>rfquispel Development</project.organization.name>
+		
+		<!-- Versiones de Dependencias -->
+		<lombok.version>1.18.30</lombok.version>
+		<mysql.connector.version>8.0.33</mysql.connector.version>
+	</properties>
+	<dependencies>
+
+	<dependency>
+			<groupId>org.springframework.boot</groupId>
+			<artifactId>spring-boot-starter-data-jpa</artifactId>
+		</dependency>
+		<dependency>
+			<groupId>org.springframework.boot</groupId>
+			<artifactId>spring-boot-starter-web</artifactId>
+		</dependency>
+
+		<dependency>
+			<groupId>com.mysql</groupId>
+			<artifactId>mysql-connector-j</artifactId>
+			<scope>runtime</scope>
+		</dependency>
+		
+		<dependency>
+		    <groupId>org.postgresql</groupId>
+		    <artifactId>postgresql</artifactId>
+		</dependency>
+		
+		
+		<dependency>
+			<groupId>org.projectlombok</groupId>
+			<artifactId>lombok</artifactId>
+			<optional>true</optional>
+		</dependency>
+		<dependency>
+			<groupId>org.springframework.boot</groupId>
+			<artifactId>spring-boot-starter-test</artifactId>
+			<scope>test</scope>
+		</dependency>
+	</dependencies>
+
+	<build>
+		<plugins>
+			<plugin>
+				<groupId>org.springframework.boot</groupId>
+				<artifactId>spring-boot-maven-plugin</artifactId>
+				<configuration>
+					<excludes>
+						<exclude>
+							<groupId>org.projectlombok</groupId>
+							<artifactId>lombok</artifactId>
+						</exclude>
+					</excludes>
+				</configuration>
+			</plugin>
+		</plugins>
+	</build>
+
+</project>
